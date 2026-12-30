@@ -77,7 +77,7 @@ In the `<product cycle>` section, the first value is the product identifier and 
 
 The repository also includes two DOI-tagged archives:
 
-- `Code  in 10.1371journal.pone.0348884.zip`: source code archive for paper [1], preserving the former `Code/` file tree;
+- `Code in 10.1371journal.pone.0348884.zip`: source code archive for paper [1], preserving the former `Code/` file tree;
 - `Results in 10.1371journal.pone.0348884.zip`: experimental result archive for paper [1], preserving the former `results/` files.
 
 ## References
@@ -95,10 +95,10 @@ The other instances for assembly/disassembly line balancing and related scheduli
 ## Document Index
 
 - [Descriptions of instance set (DOCX)](Descriptions%20of%20instance%20set.docx) — original instance-set description
-- [Code archive](Code%20%20in%2010.1371journal.pone.0348884.zip) — source code for paper [1]
+- [Code archive](Code%20in%2010.1371journal.pone.0348884.zip) — source code for paper [1]
 - [Results archive](Results%20in%2010.1371journal.pone.0348884.zip) — experimental results for paper [1]
 - [CHANGELOG.md](CHANGELOG.md) — version history and changelog
 - [VERSION](VERSION) — current version
 - [LICENSE](LICENSE) — license
 
-**Maintainer:** IISO Team ｜ **Version:** 3.1.0 ｜ **Last Updated:** 2026-12-26
+**Maintainer:** IISO Team ｜ **Version:** 3.1.1 ｜ **Last Updated:** 2026-12-31
