@@ -1,8 +1,8 @@
-# Instances_RALSP
+# Instances_Reconfigurable_ALSP
 
 ## 1. Instances for reconfigurable assembly line scheduling problems
 
-This project contains the benchmark instances used in [1], stored in the `Instances` folder. The reconfigurable assembly line scheduling problem (RALSP) determines product sequencing and batch switching decisions while simultaneously considering:
+This repository (`Instances_Reconfigurable_ALSP`) contains the benchmark instances used in [1], stored in the `Instances` folder. The reconfigurable assembly line scheduling problem (RALSP) determines product sequencing and batch switching decisions while simultaneously considering:
 
 - reconfiguration cost;
 - production workload equalization;

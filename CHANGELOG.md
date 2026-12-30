@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Renamed the repository from `Instances_RALSP` to `Instances_Reconfigurable_ALSP`; the GitHub repository name and the `README.md` title now use the new name.
+
 ## [3.1.0] - 2026-12-26
 
 ### Added
